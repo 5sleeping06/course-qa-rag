@@ -24,6 +24,7 @@ install-maven.ps1
 install-docker.log
 docker-install-trace.log
 *.log
+*.err
 
 # ---------- 一次性辅助脚本 ----------
 build_*.py
