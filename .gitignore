@@ -39,3 +39,6 @@ check_http.py
 .idea/
 *.iml
 .vscode/
+
+# 提交给老师用的打包目录
+submit/
